@@ -4,7 +4,7 @@ import { business, getFullAddress, getMapsEmbedUrl, getMapsLink } from "@/lib/bu
 
 export const metadata: Metadata = {
   title: "Kontakt",
-  description: `Kontakta ${business.name} på Stora Torget i Uppsala. Ring eller besök vår butik.`,
+  description: `Kontakta ${business.name} på Roslagsgatan 1 i Uppsala. Ring oss.`,
 };
 
 export default function ContactPage() {
@@ -14,7 +14,7 @@ export default function ContactPage() {
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <h1 className="text-4xl font-bold sm:text-5xl">Kontakt</h1>
           <p className="mt-6 max-w-2xl text-lg text-amber-50/90">
-            Vi finns på Stora Torget i centrala Uppsala. Ring gärna innan besök.
+            Vi finns på Roslagsgatan 1 i Godsmagasinet, Uppsala. Ring gärna innan besök.
           </p>
         </div>
       </section>
